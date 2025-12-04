@@ -1,0 +1,19 @@
+{
+  "name": "randowheel",
+  "version": "1.0.0",
+  "description": "Random wheel app scaffold",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "lint": "npm run format:check",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "prettier": "^3.2.5"
+  }
+}
